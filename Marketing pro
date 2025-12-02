@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Marketing Pro S.R.L. — Marketing digital claro y medible</title>
+  <meta name="description" content="Paquetes y servicios de marketing digital para microempresas en México. Campañas, contenido y analítica orientada a resultados.">
+  <style>
+    :root{
+      --azul:#1E3A8A; --verde:#10B981; --azul-claro:#60A5FA; --bg:#F9FAFB; --card:#FFFFFF;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,Ubuntu,"Helvetica Neue",Arial,sans-serif;color:#1A1A1A;background:var(--bg)}
+    header{padding:48px 24px;background:linear-gradient(90deg,var(--azul),var(--azul-claro));color:#fff}
+    .wrap{max-width:1100px;margin:0 auto}
+    h1{font-size:40px;margin:0 0 12px}
+    h2{font-size:28px;margin:28px 0 12px;color:var(--azul)}
+    p{line-height:1.6}
+    .cta{display:flex;gap:12px;margin-top:16px}
+    .btn{background:var(--verde);color:#fff;border:none;padding:12px 18px;border-radius:10px;font-weight:600;cursor:pointer;text-decoration:none}
+    .btn.alt{background:transparent;border:2px solid #fff;color:#fff}
+    section{padding:36px 24px}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+    .card{background:var(--card);border:1px solid #E5E7EB;border-radius:14px;padding:20px;box-shadow:0 2px 8px rgba(0,0,0,.04)}
+    .price{font-weight:800;font-size:22px;color:var(--azul)}
+    ul{padding-left:18px;margin:10px 0}
+    .table{overflow:auto;border:1px solid #E5E7EB;border-radius:12px}
+    table{width:100%;border-collapse:collapse}
+    th,td{padding:12px;border-bottom:1px solid #E5E7EB;text-align:left}
+    th{background:#E0F2FE;color:#1E3A8A}
+    .process{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}
+    footer{padding:28px 24px;background:var(--azul);color:#fff;text-align:center}
+    input,select,textarea{width:100%;padding:10px;border:1px solid #CBD5E1;border-radius:10px;margin-top:6px}
+    form .row{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px}
+    .whatsapp{display:inline-block;background:var(--verde);color:#fff;padding:10px 14px;border-radius:10px;font-weight:700;text-decoration:none}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <h1>Marketing digital claro y medible</h1>
+      <p>Campañas, contenido y analítica para microempresas en México. Resultados que se sienten en ventas, no solo en likes.</p>
+      <div class="cta">
+        <a class="btn" href="#contacto">Cotizar ahora</a>
+        <a class="btn alt" href="#paquetes">Ver paquetes</a>
+      </div>
+    </div>
+  </header>
+
+  <section id="servicios">
+    <div class="wrap">
+      <h2>Servicios</h2>
+      <div class="grid">
+        <div class="card"><h3>Social Ads</h3><p>Segmentación y optimización en Meta y TikTok.</p></div>
+        <div class="card"><h3>Google Ads</h3><p>Búsqueda, display y YouTube orientado a conversión.</p></div>
+        <div class="card"><h3>Branding y contenido</h3><p>Identidad visual y calendario editorial.</p></div>
+        <div class="card"><h3>Sitios y landings</h3><p>Páginas rápidas enfocadas en conversión.</p></div>
+        <div class="card"><h3>Email y automatización</h3><p>Flujos que nutren y convierten.</p></div>
+        <div class="card"><h3>SEO práctico</h3><p>On-page y contenido pilar.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="paquetes">
+    <div class="wrap">
+      <h2>Paquetes</h2>
+      <div class="table">
+        <table>
+          <thead>
+            <tr><th>Paquete</th><th>Ideal para</th><th>Incluye</th><th>Precio</th><th>Resultados</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Esencial</td><td>Quienes comienzan</td><td>6 posts/mes, 1 campaña básica, landing simple</td><td>$6,900 MXN</td><td>Primeros leads</td></tr>
+            <tr><td>Crecimiento</td><td>Negocios con tracción</td><td>12 posts/mes, 2 campañas, 2 landings, email básico</td><td>$12,500 MXN</td><td>Leads constantes</td></tr>
+            <tr><td>Performance</td><td>Orientado a ROI</td><td>16 posts/mes, 3 campañas optimizadas, 3 landings A/B, email avanzado</td><td>$19,900 MXN</td><td>ROAS medible</td></tr>
+            <tr><td>Premium</td><td>Posicionamiento</td><td>20 posts/mes, 4 campañas, estrategia 360, branding, SEO técnico</td><td>$29,900 MXN</td><td>Adquisición multicanal</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section id="contacto">
+    <div class="wrap">
+      <h2>Contacto</h2>
+      <form>
+        <div class="row">
+          <div><label>Nombre<input type="text" placeholder="Tu nombre"></label></div>
+          <div><label>Email<input type="email" placeholder="tu@correo.com"></label></div>
+        </div>
+        <div class="row">
+          <div><label>Teléfono<input type="tel" placeholder="+52 ..."></label></div>
+          <div><label>Giro<select><option>Servicios</option><option>Retail</option><option>Salud</option><option>Educación</option><option>Otro</option></select></label></div>
+        </div>
+        <div><label>Objetivo principal<textarea rows="4" placeholder="Más leads, ventas online, posicionamiento..."></textarea></label></div>
+        <div style="margin-top:12px">
+          <button class="btn" type="submit">Quiero una propuesta en 48h</button>
+          <a class="whatsapp" href="#">Escríbenos por WhatsApp</a>
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <footer>
+    <div class="wrap">
+      <p>Marketing Pro S.R.L. • México • © 2025</p>
+    </div>
+  </footer>
+</body>
+</html>
